@@ -1,0 +1,16 @@
+2026-06-27T11:36:08.861424Z 0 [System] [MY-015017] [Server] MySQL Server Initialization - start.
+2026-06-27T11:36:08.892370Z 0 [System] [MY-013169] [Server] C:\Program Files\MySQL\MySQL Server 9.7\bin\mysqld.exe (mysqld 9.7.0) initializing of server in progress as process 20076
+2026-06-27T11:36:09.011090Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-06-27T11:36:09.501672Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-06-27T11:36:12.749850Z 6 [Warning] [MY-010453] [Server] root@localhost is created with an empty password ! Please consider switching off the --initialize-insecure option.
+2026-06-27T11:36:17.518600Z 0 [System] [MY-015018] [Server] MySQL Server Initialization - end.
+2026-06-27T11:36:29.257692Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2026-06-27T11:36:29.680712Z 0 [System] [MY-010116] [Server] C:\Program Files\MySQL\MySQL Server 9.7\bin\mysqld.exe (mysqld 9.7.0) starting as process 23196
+2026-06-27T11:36:29.680730Z 0 [System] [MY-015603] [Server] MySQL Server has access to 16 logical CPUs.
+2026-06-27T11:36:29.680749Z 0 [System] [MY-015603] [Server] MySQL Server has access to 16849256448 bytes of physical memory.
+2026-06-27T11:36:29.705118Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-06-27T11:36:30.214353Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-06-27T11:36:30.969712Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-06-27T11:36:30.973159Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-06-27T11:36:31.080343Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2026-06-27T11:36:31.080421Z 0 [System] [MY-010931] [Server] C:\Program Files\MySQL\MySQL Server 9.7\bin\mysqld.exe: ready for connections. Version: '9.7.0'  socket: ''  port: 3307  MySQL Community Server - GPL.
