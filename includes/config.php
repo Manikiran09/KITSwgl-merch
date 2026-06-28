@@ -9,7 +9,7 @@ define('DB_HOST', '127.0.0.1');
 define('DB_USER', 'root');
 define('DB_PASS', ''); // Enter your MySQL password here
 define('DB_NAME', 'campusmart');
-define('DB_PORT', 3307);
+define('DB_PORT', 3306);
 
 // Site Configuration
 define('SITE_NAME', 'Campus Mart');

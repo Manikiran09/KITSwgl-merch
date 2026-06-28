@@ -28,40 +28,149 @@ A complete e-commerce website built for college students to purchase campus-rela
 - Order Management (View & Update Status)
 - Customer Management (View all registered customers)
 
-## Setup Instructions (XAMPP)
+## Setup Instructions (Command Line / XAMPP)
 
-### 1. Install XAMPP
-Download and install [XAMPP](https://www.apachefriends.org/) which includes Apache, MySQL, and PHP.
+Follow these steps to run the project using the command line:
 
-### 2. Copy Project
-Copy the entire `campus-mart` folder to:
-```
-C:\xampp\htdocs\campus-mart
-```
-
-### 3. Create Database
-1. Start Apache and MySQL from XAMPP Control Panel
-2. Open phpMyAdmin: http://localhost/phpmyadmin
-3. Click "Import" tab
-4. Select the file: `campus-mart/database/campusmart.sql`
-5. Click "Go" to run the script
-
-### 4. Configure Database Connection
-Open `includes/config.php` and update if needed:
+### 1. Configure the Database Port
+Open `includes/config.php` and make sure your MySQL port is correct (default is `3306`):
 ```php
-define('DB_HOST', 'localhost');
-define('DB_USER', 'root');
-define('DB_PASS', '');         // Default XAMPP has no password
-define('DB_NAME', 'campusmart');
+define('DB_PORT', 3306);
+define('DB_PASS', ''); // Set your database password if any
 ```
 
-### 5. Access the Website
-- **Store:** http://localhost/campus-mart/
-- **Admin:** http://localhost/campus-mart/admin/dashboard.php
+### 2. Import the Database Schema
+To import the database schema and sample data, open **Command Prompt (cmd)** and run:
+```cmd
+"C:\xampp\mysql\bin\mysql.exe" -u root -h 127.0.0.1 -P 3306 < "database\campusmart.sql"
+```
+*(If you have a password set, add `-p` to the command above so it prompts you for your password)*
+
+### 3. Start the PHP Server
+Start the built-in PHP server from the project root directory:
+```cmd
+C:\xampp\php\php.exe -S localhost:8000
+```
+
+### 4. Access the Website
+Once the server is running, open your browser and navigate to:
+- **Storefront:** [http://localhost:8000](http://localhost:8000)
+- **Admin Dashboard:** [http://localhost:8000/admin/dashboard.php](http://localhost:8000/admin/dashboard.php)
 
 ### Default Admin Login
 - **Email:** admin@campusmart.com
 - **Password:** admin123
+
+## Setup Instructions (macOS - XAMPP)
+
+### Prerequisites
+
+* Install **XAMPP for macOS**
+* Start **Apache** and **MySQL** from the XAMPP Control Panel.
+
+---
+
+### 1. Copy the Project
+
+Copy the project folder into the XAMPP `htdocs` directory:
+
+```bash
+/Applications/XAMPP/xamppfiles/htdocs/
+```
+
+Example:
+
+```text
+/Applications/XAMPP/xamppfiles/htdocs/campus-mart
+```
+
+---
+
+### 2. Configure the Database
+
+Open `includes/config.php` and verify the database configuration:
+
+```php
+define('DB_HOST', '127.0.0.1');
+define('DB_PORT', 3306);
+define('DB_NAME', 'campusmart');
+define('DB_USER', 'root');
+define('DB_PASS', ''); // Enter your MySQL password if you've set one
+```
+
+---
+
+### 3. Create the Database
+
+Open Terminal and run:
+
+```bash
+/Applications/XAMPP/xamppfiles/bin/mysql -u root -p
+```
+
+Create the database:
+
+```sql
+CREATE DATABASE campusmart;
+EXIT;
+```
+
+---
+
+### 4. Import the Database
+
+From the project directory, run:
+
+```bash
+/Applications/XAMPP/xamppfiles/bin/mysql -u root -p campusmart < database/campusmart.sql
+```
+
+If no password is set for MySQL, omit the `-p` flag.
+
+---
+
+### 5. Access the Website
+
+Open your browser:
+
+**Storefront**
+
+```
+http://localhost/campus-mart
+```
+
+**Admin Dashboard**
+
+```
+http://localhost/campus-mart/admin/dashboard.php
+```
+
+---
+
+### Default Admin Login
+
+**Email:** `admin@campusmart.com`
+
+**Password:** `admin123`
+
+---
+
+### Troubleshooting
+
+* Ensure **Apache** and **MySQL** are running in XAMPP.
+* If MySQL uses a different port, update `DB_PORT` in `includes/config.php`.
+* Verify the project is inside:
+
+```
+/Applications/XAMPP/xamppfiles/htdocs/campus-mart
+```
+
+* Check PHP version:
+
+```bash
+/Applications/XAMPP/xamppfiles/bin/php -v
+```
+
 
 ## Project Structure
 
